@@ -1,0 +1,30 @@
+Instalar e Configurar o Git com integração ao AzureDevOps
+
+### Instalar Git
+
+## No terminal do Debian, rode:
+# sudo apt update (→ atualiza a lista de pacotes disponíveis.)
+# sudo apt install git -y (→ instala o Git automaticamente (-y evita confirmação manual).)
+
+
+## Depois, confirme que o Git foi instalado:
+# git --version (Deve aparecer algo como: git version 2.43.0)
+
+
+## Configurar Git (nome e email)
+# git config --global user.name "Seu Nome"
+# git config --global user.email "seu-email@exemplo.com"
+
+
+## Confirme a configuração:
+# git config --list (Deve aparecer algo como: user.name=G*******
+user.email=*****@****.com)
+
+
+## Após isso, criar e entrar na pasta raiz onde vai ficar o projeto clone via terminal vs code. Ex.: cd:/Documentos/Meuprojeto
+
+## Clonar repositorio do Azure DevOps
+# git clone (Ex.: https://m****.visualstudio.com/tu*****/_git/tu*****-n**-exa-etl)
+# vai pedir login Azure: ***@******.com
+# vai pedir senha ou melhor opção > PAT(personal access tokens)
+
